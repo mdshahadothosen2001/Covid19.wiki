@@ -1,4 +1,4 @@
-**wiki**
+**Covid19**
 
 * [Home](https://github.com/mdshahadothosen2001/Covid19/wiki)
 
